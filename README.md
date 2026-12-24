@@ -46,7 +46,7 @@ Também construo projetos práticos em **Python e dados** — ETL, automações 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fbgg2k&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub de Fbgg2k" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fbgg2k&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas por Fbgg2k" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fbgg2k&layout=compact&langs_count=8&hide=Cython,C,C%2B%2B&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas por Fbgg2k" />
 
 <br/>
 
